@@ -1,0 +1,84 @@
+.form__ota {
+    width: 500px;
+    height: 530px;
+    gap: 20px;
+    background-color: white;
+    box-shadow: 5px 0px 60px black;
+    border-radius: 8px;
+
+    position: fixed;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+
+.btn10 {
+    position: absolute;
+    text-align: center;
+    width: 250px;
+    height: 50px;
+    border-radius: 30px;
+    border: 1px solid gray;
+    background: white;
+    font-size: 18px;
+    top: 430px;
+    margin-left: 920px;
+
+}
+
+.inp {
+    width: 450px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 30px;
+    border: 2px solid gray;
+}
+
+.inp2 {
+    width: 450px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 30px;
+    border: 2px solid gray;
+}
+
+.inp3 {
+    width: 450px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 30px;
+    border: 2px solid gray;
+}
+
+.inp4 {
+    width: 450px;
+    height: 40px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 30px;
+    border: 2px solid gray;
+}
+
+.btn8 {
+    width: 450px;
+    height: 40px;
+    margin-left: 30px;
+    margin-top: 20px;
+    border-radius: 80px;
+    color: white;
+    background-color: #1DA1F2;
+    border: none;
+}
+.img3{
+    margin-top: 20px;
+    margin-left: 200px;
+}
+.text{
+    margin-top: 30px;
+    margin-left: 30px;
+}
